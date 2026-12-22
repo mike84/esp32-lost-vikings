@@ -1,0 +1,15 @@
+[scheme:vikings_ram]
+entries:
+    bss -> extern_ram
+
+[mapping:vikings_ram]
+archive: libmain.a
+entries:
+    v2_vm (vikings_ram)
+    v2_render_funcs (vikings_ram)
+    v2_gamestate (vikings_ram)
+    v2_hash_hot (vikings_ram)
+    lv_backend (vikings_ram)
+    v2_ail (vikings_ram)
+    v2_ail_native (vikings_ram)
+    lv_audio (vikings_ram)

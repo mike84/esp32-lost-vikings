@@ -1,0 +1,10 @@
+{
+  "tiny386": {
+    "url": "https://github.com/hchunhui/tiny386.git",
+    "commit": "178c84e1c67ed672100b27714f2e4e45577e56f7"
+  },
+  "lv-engine": {
+    "url": "https://github.com/akaWolf/LostVikings.git",
+    "commit": "56e950d8c3b1cbc1ab57155dd69dbc5e15d620f2"
+  }
+}
